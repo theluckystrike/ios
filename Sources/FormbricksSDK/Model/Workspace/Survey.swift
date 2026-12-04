@@ -21,7 +21,7 @@ struct LanguageDetail: Codable {
     let id: String
     let code: String
     let alias: String?
-    let projectId: String
+    let projectId: String?
 }
 
 // MARK: - New types for projectOverwrites
